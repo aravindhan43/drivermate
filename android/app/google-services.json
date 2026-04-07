@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1089805958048",
+    "project_id": "test-drivermate",
+    "storage_bucket": "test-drivermate.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089805958048:android:8fa36fb2b5bfded27402c5",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNdqHSpL-eHSVXPO9qvUBmuGHrDPLzqEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
